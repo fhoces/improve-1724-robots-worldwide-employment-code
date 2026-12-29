@@ -1,0 +1,5 @@
+file	public address	date	sha256	note
+real/Socio_Economic_Accounts.xlsx	https://dataverse.nl/api/access/datafile/199095	2026-12-28	8cf5ed3d1b7d7ddae93037cc5e1c1d0a2721b9a7679dcc076b85ac5220c576ce	WIOD 2016 release, Socio Economic Accounts (doi 10.34894/PJ2M1C), linked from https://www.rug.nl/ggdc/valuechain/wiod/wiod-2016-release
+real/Exchange_Rates.xlsx	https://dataverse.nl/api/access/datafile/199097	2026-12-28	0d5b270867d604f484b44f75768f4e22c5cc1c0292f6a06f8eabd1ab20e4c3cc	WIOD 2016 release, exchange rates, US dollars per unit of local currency
+(not held) ifr_industry.csv	none (IFR World Robotics, sold)			operational stock by country, industry, year
+(not held) ifr_application.csv	none (IFR World Robotics, sold)			operational stock by country, application, year

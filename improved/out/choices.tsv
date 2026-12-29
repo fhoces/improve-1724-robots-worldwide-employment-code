@@ -1,0 +1,23 @@
+switch	default	where in the paper
+years	[2005, 2014]	p. 2: 'reduced to 2005-2014'
+ifr_industry_columns	{"country": "country", "year": "year", "industry": "industry_code", "stock": "operational_stock"}	IFR file layout; not in the paper; map to the columns of the file you hold
+ifr_application_columns	{"country": "country", "year": "year", "application": "application_code", "stock": "operational_stock"}	IFR file layout; not in the paper
+ifr_country_to_wiod	{"Australia": "AUS", "Austria": "AUT", "Belgium": "BEL", "Bulgaria": "BGR", "Brazil": "BRA", "Canada": "CAN", "Switze...	Table 1 country names; key of the merge with WIOD (p. 2)
+north_america	{"label": "North America", "members": ["United States", "Mexico", "Canada"], "impute": ["Mexico", "Canada"]}	p. 2: Mexico and Canada lumped under North America; the first year with a separate record is read from the file
+us_before_split	na_minus_imputed	not stated; options: na_minus_imputed, na_as_is
+sector_map	{"Agriculture": {"ifr": ["A-B"], "wiod": ["A01", "A02", "A03"]}, "Mining and quarrying": {"ifr": ["C"], "wiod": ["B"]...	p. 2 (15 sectors), Table 2 (14 named), p. 6 (Acemoglu and Restrepo 2017 classification); 'Metal products' as 15th is our guess
+unspecified_codes	["99"]	IFR unspecified industry; not in the paper. Aggregates such as D (all manufacturing) and TOTAL are never read: only the codes of sector_map are
+unspecified	proportional	not stated; Acemoglu and Restrepo allocate in proportion; options: proportional, drop
+zero_robots	drop_cell	not stated (477 of 615 cells kept, Tables 3 and 4); options: drop_cell, log1p
+employment	EMPE	Table 1 header 'Employees'; options: EMPE, EMP
+employment_fallback	EMP	Table 1: China's employees equal WIOD EMP (its EMPE is blank); added after the check of Table 1 (part A), with a dated line in the note of choices; options: EMP, none
+wage	COMP/EMPE	p. 7, W not defined; options: COMP/EMPE, LAB/EMP
+li_denominator	K	p. 7 'employees/capital stock'; the 2020 version says capital compensation (CAP); options: K, CAP
+li_country_mean	mean_of_ratios	p. 7 'larger than the country mean'; options: mean_of_ratios, ratio_of_totals
+weight_year	2005	Table notes: 'weighted by sectoral employment in 2005'
+vcov	HC1	Table notes: 'Robust standard error'; options: HC1, HC0
+developed	["AUS", "AUT", "BEL", "CAN", "CHE", "CZE", "DEU", "DNK", "ESP", "EST", "FIN", "FRA", "GBR", "GRC", "IRL", "ITA", "JPN...	not stated; IMF World Economic Outlook April 2018 advanced economies among the 41; agrees with the groups named on p. 3
+unspecified_application_codes	["900", "999"]	IFR unspecified application; left out of the TP shares (not stated). Class totals (three-digit codes ending in 0) and TOTAL are never read as applications
+tp_level	detailed	p. 7 'each application'; options: detailed (three-digit codes), main (first two digits + 0)
+tp_log	true	trend of log TP (the trend variables are trends of logs, p. 7)
+iv_country_fe	included	Table 4 notes: country and industry fixed effects; with a country-level TP the IV is then not identified; options: included, excluded

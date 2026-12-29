@@ -1,0 +1,3 @@
+table	column	term	coef	se	N	note
+3 OLS	Emerging	dR	-0.031	0.018	117	carries the level (runner-up); PDF page 15
+4 IV	Emerging	dR	-0.343	0.112	117	main output of the score; not identified as printed; PDF page 16

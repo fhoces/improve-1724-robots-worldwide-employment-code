@@ -1,0 +1,26 @@
+passed	C1 kept cells developed	wanted 360	got 360
+passed	C1 kept cells emerging	wanted 117	got 117
+passed	C1 China cells kept (EMPE blank, EMP stands in)	wanted > 0	got 15
+passed	C2 same cells as the separate version	wanted 477	got 477
+passed	C2 cell values dN, largest difference	wanted 0.0	got 9.853229343548264e-15
+passed	C2 cell values dR, largest difference	wanted 0.0	got 2.1371793224034263e-14
+passed	C2 cell values dVA, largest difference	wanted 0.0	got 1.1934897514720433e-14
+passed	C2 cell values dW, largest difference	wanted 0.0	got 8.618106228652778e-15
+passed	C2 cell values li, largest difference	wanted 0.0	got 0.0
+passed	C2 cell values weight, largest difference	wanted 0.0	got 2.9103830456733704e-11
+passed	C3 Table 3 Developed, robot stock (coef, se) against statsmodels	wanted (-0.034639, 0.014054)	got (-0.034639, 0.014054)
+passed	C3 Table 3 Developed x li, robot stock (coef, se) against statsmodels	wanted (-0.033114, 0.017186)	got (-0.033114, 0.017186)
+passed	C3 Table 3 Emerging, robot stock (coef, se) against statsmodels	wanted (-0.318287, 0.034834)	got (-0.318287, 0.034834)
+passed	C3 Table 3 Emerging x li, robot stock (coef, se) against statsmodels	wanted (-0.297707, 0.03578)	got (-0.297707, 0.03578)
+passed	C4 recovery, made-up set value -0.34 (within two standard errors)	wanted -0.34	got (-0.2977, 0.0358)
+passed	C5 exact set, Table 3 Developed x li, dR	wanted -0.03	got -0.03
+passed	C5 exact set, Table 3 Developed x li, dRxli	wanted 0.01	got 0.01
+passed	C5 exact set, Table 3 Developed x li, li	wanted 0.002	got 0.002
+passed	C5 exact set, Table 3 Emerging x li, dR	wanted -0.34	got -0.34
+passed	C5 exact set, Table 3 Emerging x li, dRxli	wanted -0.02	got -0.02
+passed	C5 exact set, Table 3 Emerging x li, li	wanted -0.01	got -0.01
+passed	C6 IV as printed (country fixed effects): not identified in all six columns	wanted 6	got 6
+passed	C7 exact set, IV without country fixed effects, Developed x li, dR	wanted -0.03	got -0.03
+passed	C7 exact set, IV without country fixed effects, Developed x li, dRxli	wanted 0.01	got 0.01
+passed	C7 exact set, IV without country fixed effects, Emerging x li, dR	wanted -0.34	got -0.34
+passed	C7 exact set, IV without country fixed effects, Emerging x li, dRxli	wanted -0.02	got -0.02
